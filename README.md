@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0094-binary-tree-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0496-next-greater-element-i) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0075-sort-colors) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Two Pointers
@@ -189,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0160-intersection-of-two-linked-lists) |
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0070-climbing-stairs) |
