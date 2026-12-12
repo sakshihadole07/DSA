@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1920-build-array-from-permutation) |
 | [2073-time-needed-to-buy-tickets](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/2073-time-needed-to-buy-tickets) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1143-longest-common-subsequence) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Queue
 |  |
 | ------- |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0977-squares-of-a-sorted-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2396-strictly-palindromic-number](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/2396-strictly-palindromic-number) |
 ## Sorting
 |  |
