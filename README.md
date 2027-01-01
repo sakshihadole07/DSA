@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0349-intersection-of-two-arrays) |
 | [0450-delete-node-in-a-bst](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0450-delete-node-in-a-bst) |
@@ -393,4 +394,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0051-n-queens) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sakshihadole07/Binary-Search-Tree/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
